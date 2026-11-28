@@ -128,4 +128,4 @@ python scripts/generate_sample_data.py --diretorio data/copias
 
 ## Autor e licença
 
-João Guilherme da Silva. Licença MIT. [Texto da licença](LICENSE)
+João Guilherme da Silva. 
